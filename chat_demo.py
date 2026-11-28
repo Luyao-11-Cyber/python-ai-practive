@@ -7,7 +7,7 @@ load_dotenv()
 
 client = OpenAI(
     api_key=os.getenv("OPENAI_API_KEY"),
-    # base_url="https://你的服务商地址/v1",
+    base_url="https://api.deepseek.v1",
 )
 
 # 2. 用来保存多轮对话上下文的列表
@@ -32,7 +32,7 @@ while True:
 
     # 3. 开启 stream=True 实现流式打字机输出
     response = client.chat.completions.create(
-        model="gpt-4o-mini",  # 如果用的是其他模型，替换成对应模型名称
+        model="deepseek-chat",  # 如果用的是其他模型，替换成对应模型名称
         messages=messages,
         stream=True,
     )
