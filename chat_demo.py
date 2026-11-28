@@ -27,10 +27,9 @@ def save_notes(history: list[dict], fmt: str = "md") -> Path | None:
         return None
 
     NOTES_DIR.mkdir(exist_ok=True)
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     ext = "md" if fmt.lower() == "md" else "txt"
-    file_path = NOTES_DIR / f"chat_{timestamp}.{ext}"
-
+    idx = len(list(NOTES_DIR.glob(f"note_*.{ext}"))) + 1
+    file_path = NOTES_DIR / f"note_{idx}.{ext}"
     if ext == "md":
         lines = [
             "# AI 对话学习笔记",
