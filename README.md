@@ -38,3 +38,65 @@ my\_ai\_demo/
 
 └── README.md          # 项目说明文档
 
+
+
+🚀 本地运行指南
+
+
+
+1\. 克隆仓库并进入目录
+
+Bash
+
+git clone \[https://github.com/Luyao-11-Cyber/python-ai-practive.git](https://github.com/Luyao-11-Cyber/python-ai-practive.git)
+
+cd python-ai-practive
+
+
+
+2\. 安装依赖（自动创建虚拟环境）
+
+Bash
+
+uv sync
+
+
+
+3\. 配置 API Key
+
+在项目根目录创建 .env 文件，填入你的 API Key：
+
+
+
+代码段
+
+OPENAI\_API\_KEY=“你的真实\_API\_Key”
+
+
+
+4\. 启动对话
+
+Bash
+
+uv run python chat\_demo.py
+
+📝 学习路线与后续计划
+
+\[x] 搭建 uv 虚拟环境并跑通基础对话
+
+
+
+\[x] 实现 .env 密钥安全隔离并托管至 GitHub
+
+
+
+\[x] 升级为流式打字机输出 (stream=True)
+
+
+
+\[ ] 支持将对话记录自动保存为本地 Markdown / TXT 笔记
+
+
+
+\[ ] 使用 Streamlit 搭建可视化网页聊天界面
+
