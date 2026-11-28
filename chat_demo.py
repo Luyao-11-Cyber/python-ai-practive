@@ -12,7 +12,7 @@ messages = [
     {"role": "system", "content": "你是一个耐心、务实的 Python 与 AI 编程导师，回答简洁清晰。"}
 ]
 
-print("对话已开始！输入 'quit' 退出。\n")
+print("哈喽你好！对话已开始！输入 'quit' 退出。\n")
 
 while True:
     user_input = input("你：").strip()
