@@ -19,7 +19,7 @@ while True:
     if not user_input:
         continue
     if user_input.lower() == "quit":
-        print("再见，继续加油！")
+        print("再见，爸爸！")
         break
 
     messages.append({"role": "user", "content": user_input})
