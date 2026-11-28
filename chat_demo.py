@@ -7,7 +7,7 @@ load_dotenv()
 
 client = OpenAI(
     api_key=os.getenv("OPENAI_API_KEY"),
-    base_url="https://api.deepseek.v1",
+    base_url="https://api.deepseek.com",
 )
 
 # 2. 用来保存多轮对话上下文的列表
