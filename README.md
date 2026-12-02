@@ -81,6 +81,7 @@ Bash
 uv run python chat\_demo.py
 
 📝 学习路线与后续计划
+First week
 
 \[x] 搭建 uv 虚拟环境并跑通基础对话
 
