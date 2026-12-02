@@ -94,9 +94,9 @@ uv run python chat\_demo.py
 
 
 
-\[ ] 支持将对话记录自动保存为本地 Markdown / TXT 笔记
+\[x] 支持将对话记录自动保存为本地 Markdown / TXT 笔记
 
 
 
-\[ ] 使用 Streamlit 搭建可视化网页聊天界面
+\[x] 使用 Streamlit 搭建可视化网页聊天界面
 

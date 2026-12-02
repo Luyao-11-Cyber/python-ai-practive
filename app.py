@@ -119,8 +119,18 @@ if prompt:
             messages=api_messages,
             stream=True,
         )
-        full_reply = st.write_stream(stream)
-
+        placeholder = st.empty()
+        full_reply = ""
+        for chunk in stream:
+             if isinstance(chunk, str):
+                 piece = chunk
+             else:
+                 choices = getattr(chunk, "choices", None) or []
+                 delta = getattr(choices[0], "delta", None) if choices else None
+                 piece = getattr(delta, "content", None) or ""
+             if piece:
+                  full_reply += piece
+                  placeholder.markdown(full_reply)        
     # 4. 保存助手完整回复到会话历史
     st.session_state.messages.append({"role": "assistant", "content": full_reply})
     st.rerun()
